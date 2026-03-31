@@ -176,7 +176,7 @@ The project strengthened knowledge of Linux scripting, system-level operations, 
 
 ## 👤 Author
 
--**Ankur Sameer Kher**
+**NAME** -Ankur Sameer Kher
 
 -**Registration No**: `24BCY10059`
 
